@@ -1,0 +1,23 @@
+{
+  "model_type": "Pipeline(StandardScaler + IsolationForest)",
+  "features": [
+    "value",
+    "gas_limit",
+    "priority_fee",
+    "input_data_size"
+  ],
+  "dataset_source": "Public historical Ethereum mempool sample (read-only)",
+  "n_samples": 1200,
+  "contamination": 0.05,
+  "anomalies_detected": 60,
+  "anomaly_rate_pct": 5.0,
+  "score_min": -0.1873,
+  "score_median": 0.2122,
+  "score_max": 0.2316,
+  "feature_medians": {
+    "value": 0.0,
+    "gas_limit": 325008.0,
+    "priority_fee": 4.1166,
+    "input_data_size": 522.0
+  }
+}
