@@ -38,3 +38,7 @@ Thumbs.db
 *.log*
 *.tmp
 .ipynb_checkpoints
+__pycache__/
+*.pyc
+.pytest_cache/
+
